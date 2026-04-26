@@ -18,8 +18,7 @@
 
 - 🏗️ I build systems from **idea → architecture → execution**  
 - 🤖 Focused on **AI agents, automation, and real-world problem solving**  
-- ⚡ Leveraging **AI to accelerate development, learning, and execution**  
-- 🎓 Studying at **FPT University**  
+- ⚡ Leveraging **AI to accelerate development, learning, and execution**   
 - 🚀 I care about **shipping systems, not just writing code**  
 
 ---
